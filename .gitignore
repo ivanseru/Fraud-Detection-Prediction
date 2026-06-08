@@ -11,14 +11,14 @@ env/
 .ipynb_checkpoints/
 *.ipynb_checkpoints
 
-# Model artifacts (large binaries)
+# Large intermediate numpy arrays (not needed for inference)
 models/*.npy
-models/*.pkl
 models/*.pt
-models/*.joblib
 
 # Results (generated plots)
 results/*.png
+
+# artifacts/ IS tracked — Streamlit Cloud needs the trained model
 
 # OS
 .DS_Store
